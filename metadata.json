@@ -1,0 +1,5 @@
+{
+  "name": "PALPITES DO RODRIGUES",
+  "description": "Uma aplicação avançada de previsão estatística para sequências numéricas, utilizando Gradient Boosting e LSTM simulado via Gemini para gerar palpites baseados em histórico.",
+  "requestFramePermissions": []
+}
